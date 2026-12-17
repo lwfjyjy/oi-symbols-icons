@@ -1,0 +1,16 @@
+id = "lwf.oi-symbols-icons"
+name = "oi-symbols-icons"
+version = "0.1.0"
+description = "Symbols 文件图标主题，非官方移植自 vscode-symbols。"
+icon = "icons/plugin-icon.svg"
+icon-dark = "icons/plugin-icon-dark.svg"
+authors = ["lwf"]
+license = "MIT"
+change-notes = "首次发布：非官方移植自 vscode-symbols 的 Symbols 文件图标主题。"
+categories = ["icon-themes"]
+engines.openidea = "^1.2"
+
+[[contributes.iconThemes]]
+id = "symbols"
+label = "oi-symbols-icons"
+path = "icons/theme.json"
