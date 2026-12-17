@@ -6,6 +6,7 @@ icon = "icons/plugin-icon.svg"
 icon-dark = "icons/plugin-icon-dark.svg"
 authors = ["lwf"]
 license = "MIT"
+homepage = "https://github.com/lwfjyjy/oi-symbols-icons"
 change-notes = "首次发布：非官方移植自 vscode-symbols 的 Symbols 文件图标主题。"
 categories = ["icon-themes"]
 engines.openidea = "^1.2"
