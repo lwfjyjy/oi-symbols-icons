@@ -3,6 +3,14 @@
 Symbols 文件图标主题，非官方移植自 [vscode-symbols](https://github.com/miguelsolorio/vscode-symbols)。
 纯数据图标主题插件，无需权限。
 
+## 图标预览
+
+在 OpenIDEA 中应用本主题后的 `symbols-demo` 示例文件夹效果（同一张长截图自上而下切成 3 段，自左向右平铺；点击图片可查看原图）：
+
+| 1/3 | 2/3 | 3/3 |
+| :---: | :---: | :---: |
+| [![图标预览 1/3](docs/preview-1.png)](docs/preview-1.png) | [![图标预览 2/3](docs/preview-2.png)](docs/preview-2.png) | [![图标预览 3/3](docs/preview-3.png)](docs/preview-3.png) |
+
 ## ⚠️ 非官方移植声明
 
 本插件是社区制作的非官方移植，与原作者 Miguel Solorio、原 vscode-symbols 项目没有隶属、合作或背书关系，也与 Visual Studio Code / Microsoft 无关。原作品版权归原作者，本移植的修改同样按 MIT 许可提供（见 [LICENSE](LICENSE)）。
